@@ -72,7 +72,7 @@ start_date=1888           / data posadzenia drzewa, zwykle przybliżona
 
 Stosuj pliki w [/archive/](/archive) `gdos_pomniki_przyrody_punktowe-init-ref.geojson` **wyłącznie** do kontroli ewentualnych uszkodzeń danych — zawiera on wiele obiektów w oryginalnym (niezminifikowanym) formacie.
 
-## Q-kody `species:wikidata` i lista `species:wikipedia` :
+## Q-kody `species:wikidata` i lista `species:wikipedia` : <sub>*(lista jest niepełna)*</sub>
 
 ```
 Ailanthus altissima         › Q159570 › pl:Bożodrzew gruczołkowaty
@@ -162,7 +162,7 @@ Thuja plicata               › Q147417 › pl:Żywotnik olbrzymi
 Thuja occidentalis          › Q147468 › pl:Żywotnik zachodni
 ```
 
-## "Gatunki" bez określonej odmiany z `genus:wikidata` i `genus:wikipedia` :
+## "Gatunki" bez określonej odmiany z `genus:wikidata` i `genus:wikipedia` : <sub>*(lista jest niepełna)*</sub>
 ```
 Betula       › Q25243 › pl:Brzoza
 Fagus        › Q25403 › pl:Buk
@@ -216,6 +216,13 @@ waterway=waterfall
 denotation=natural_monument
 protected=yes
 ```
+
+## [Better JOSM](https://github.com/Yukiroshi/Clean-JOSM) od [Yukiro](https://github.com/Yukiroshi)
+<img width="360" src="https://github.com/user-attachments/assets/649d3f1c-583e-4ed2-ab53-373cbc9693e5" />
+
+- Wyświetla `species:*`(gatunek:język) w języku aplikacji JOSM
+- Gdy nie ma takiego znacznika, wyświetla `species`(gatunek)
+- Jeśli nie ma `species`(gatunek), pokazuje `genus`(rodzaj)
 
 ## Narzędzia dla [JOSM scripting plugin](https://wiki.openstreetmap.org/wiki/JOSM/Plugins/Scripting)
 * [JOSMscripting merge_node_gid_pairs.py](<utils/JOSMscripting merge_node_gid_pairs.py>) - szuka węzłów z tym samym `ref:gid` i łączy w jeden, a właściwości, których wartości się różnią, są łączone średnikiem
