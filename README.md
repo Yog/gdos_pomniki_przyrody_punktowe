@@ -72,7 +72,11 @@ start_date=1888           / data posadzenia drzewa, zwykle przybliżona
 
 Stosuj pliki w [/archive/](/archive) `gdos_pomniki_przyrody_punktowe-init-ref.geojson` **wyłącznie** do kontroli ewentualnych uszkodzeń danych — zawiera on wiele obiektów w oryginalnym (niezminifikowanym) formacie.
 
+
+
 ## Q-kody `species:wikidata` i lista `species:wikipedia` : <sub>*(lista jest niepełna)*</sub>
+
+Pełna lista Wikidata [List of Species](https://wiki.openstreetmap.org/wiki/Tag:natural%3Dtree/List_of_Species)
 
 ```
 Ailanthus altissima         › Q159570 › pl:Bożodrzew gruczołkowaty
